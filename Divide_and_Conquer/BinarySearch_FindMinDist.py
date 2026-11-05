@@ -67,7 +67,7 @@ if __name__=='__main__':
     nums = [10,9,1,8]
     d = 2
     for num in arr:
-        print(findTheDistanceValue(arr, nums))
+        print(findTheDistanceValue(num, nums))
 
             
 
